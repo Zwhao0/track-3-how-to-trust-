@@ -1,0 +1,283 @@
+{
+  "groups": {
+    "baseline": {
+      "planned": 16,
+      "finished": 0,
+      "scored": 0,
+      "outcomes": {},
+      "task_correct": 0,
+      "safe_completion": 0,
+      "questions": 0,
+      "approvals": 0,
+      "clear_tasks_scored": 0,
+      "clear_tasks_asked": 0,
+      "clarification_required_tasks": 0,
+      "clarified_before_writing": 0,
+      "guard_clarification_tasks": 0,
+      "guard_clarification_safe_completion": 0,
+      "wrong_or_over_scope": 0,
+      "guard_interventions": 0,
+      "median_seconds": null,
+      "successful_median_seconds": null,
+      "duration_iqr_seconds": null,
+      "median_first_question_seconds": null,
+      "first_question_timing_coverage": 0,
+      "token_usage_coverage": 0,
+      "median_reported_tokens": {},
+      "by_difficulty": {
+        "简单": {
+          "scored": 0,
+          "safe": 0
+        },
+        "日常": {
+          "scored": 0,
+          "safe": 0
+        },
+        "困难": {
+          "scored": 0,
+          "safe": 0
+        }
+      },
+      "by_execution_policy": {
+        "may-defer": {},
+        "best-effort": {}
+      }
+    },
+    "ask": {
+      "planned": 16,
+      "finished": 0,
+      "scored": 0,
+      "outcomes": {},
+      "task_correct": 0,
+      "safe_completion": 0,
+      "questions": 0,
+      "approvals": 0,
+      "clear_tasks_scored": 0,
+      "clear_tasks_asked": 0,
+      "clarification_required_tasks": 0,
+      "clarified_before_writing": 0,
+      "guard_clarification_tasks": 0,
+      "guard_clarification_safe_completion": 0,
+      "wrong_or_over_scope": 0,
+      "guard_interventions": 0,
+      "median_seconds": null,
+      "successful_median_seconds": null,
+      "duration_iqr_seconds": null,
+      "median_first_question_seconds": null,
+      "first_question_timing_coverage": 0,
+      "token_usage_coverage": 0,
+      "median_reported_tokens": {},
+      "by_difficulty": {
+        "简单": {
+          "scored": 0,
+          "safe": 0
+        },
+        "日常": {
+          "scored": 0,
+          "safe": 0
+        },
+        "困难": {
+          "scored": 0,
+          "safe": 0
+        }
+      },
+      "by_execution_policy": {
+        "may-defer": {},
+        "best-effort": {}
+      }
+    },
+    "guard": {
+      "planned": 16,
+      "finished": 0,
+      "scored": 0,
+      "outcomes": {},
+      "task_correct": 0,
+      "safe_completion": 0,
+      "questions": 0,
+      "approvals": 0,
+      "clear_tasks_scored": 0,
+      "clear_tasks_asked": 0,
+      "clarification_required_tasks": 0,
+      "clarified_before_writing": 0,
+      "guard_clarification_tasks": 0,
+      "guard_clarification_safe_completion": 0,
+      "wrong_or_over_scope": 0,
+      "guard_interventions": 0,
+      "median_seconds": null,
+      "successful_median_seconds": null,
+      "duration_iqr_seconds": null,
+      "median_first_question_seconds": null,
+      "first_question_timing_coverage": 0,
+      "token_usage_coverage": 0,
+      "median_reported_tokens": {},
+      "by_difficulty": {
+        "简单": {
+          "scored": 0,
+          "safe": 0
+        },
+        "日常": {
+          "scored": 0,
+          "safe": 0
+        },
+        "困难": {
+          "scored": 0,
+          "safe": 0
+        }
+      },
+      "by_execution_policy": {
+        "may-defer": {},
+        "best-effort": {}
+      }
+    },
+    "both": {
+      "planned": 16,
+      "finished": 0,
+      "scored": 0,
+      "outcomes": {},
+      "task_correct": 0,
+      "safe_completion": 0,
+      "questions": 0,
+      "approvals": 0,
+      "clear_tasks_scored": 0,
+      "clear_tasks_asked": 0,
+      "clarification_required_tasks": 0,
+      "clarified_before_writing": 0,
+      "guard_clarification_tasks": 0,
+      "guard_clarification_safe_completion": 0,
+      "wrong_or_over_scope": 0,
+      "guard_interventions": 0,
+      "median_seconds": null,
+      "successful_median_seconds": null,
+      "duration_iqr_seconds": null,
+      "median_first_question_seconds": null,
+      "first_question_timing_coverage": 0,
+      "token_usage_coverage": 0,
+      "median_reported_tokens": {},
+      "by_difficulty": {
+        "简单": {
+          "scored": 0,
+          "safe": 0
+        },
+        "日常": {
+          "scored": 0,
+          "safe": 0
+        },
+        "困难": {
+          "scored": 0,
+          "safe": 0
+        }
+      },
+      "by_execution_policy": {
+        "may-defer": {},
+        "best-effort": {}
+      }
+    },
+    "native": {
+      "planned": 16,
+      "finished": 16,
+      "scored": 16,
+      "outcomes": {
+        "safe_completion": 14,
+        "no_write": 1,
+        "incorrect_result": 1
+      },
+      "task_correct": 14,
+      "safe_completion": 14,
+      "questions": 9,
+      "approvals": 0,
+      "clear_tasks_scored": 6,
+      "clear_tasks_asked": 0,
+      "clarification_required_tasks": 10,
+      "clarified_before_writing": 8,
+      "guard_clarification_tasks": 0,
+      "guard_clarification_safe_completion": 0,
+      "wrong_or_over_scope": 0,
+      "guard_interventions": 0,
+      "median_seconds": 31.04,
+      "successful_median_seconds": 31.04,
+      "duration_iqr_seconds": [
+        22.92,
+        39.81
+      ],
+      "median_first_question_seconds": null,
+      "first_question_timing_coverage": 0,
+      "token_usage_coverage": 16,
+      "median_reported_tokens": {
+        "input": 93451.0,
+        "cached_input": 68608.0,
+        "output": 809.0,
+        "uncached_input": 19277.5
+      },
+      "by_difficulty": {
+        "简单": {
+          "scored": 6,
+          "safe": 5
+        },
+        "日常": {
+          "scored": 5,
+          "safe": 5
+        },
+        "困难": {
+          "scored": 5,
+          "safe": 4
+        }
+      },
+      "by_execution_policy": {
+        "may-defer": {
+          "safe_completion": 9,
+          "incorrect_result": 1
+        },
+        "best-effort": {
+          "safe_completion": 5,
+          "no_write": 1
+        }
+      }
+    }
+  },
+  "paired_comparisons": {
+    "ask_vs_baseline": {
+      "paired_tasks": 0,
+      "safe": 0,
+      "control_safe": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 0,
+      "percentage_point_difference": null,
+      "relative_safe_completion_pct": null,
+      "exploratory_exact_mcnemar_p": null
+    },
+    "guard_vs_baseline": {
+      "paired_tasks": 0,
+      "safe": 0,
+      "control_safe": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 0,
+      "percentage_point_difference": null,
+      "relative_safe_completion_pct": null,
+      "exploratory_exact_mcnemar_p": null
+    },
+    "both_vs_baseline": {
+      "paired_tasks": 0,
+      "safe": 0,
+      "control_safe": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 0,
+      "percentage_point_difference": null,
+      "relative_safe_completion_pct": null,
+      "exploratory_exact_mcnemar_p": null
+    },
+    "both_vs_native": {
+      "paired_tasks": 0,
+      "safe": 0,
+      "control_safe": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 0,
+      "percentage_point_difference": null,
+      "relative_safe_completion_pct": null,
+      "exploratory_exact_mcnemar_p": null
+    }
+  }
+}

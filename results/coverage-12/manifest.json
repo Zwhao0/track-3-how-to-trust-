@@ -1,0 +1,92 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "codex_version": "codex-cli 0.167.0-alpha.3.2",
+  "modes": [
+    "baseline",
+    "ask",
+    "guard",
+    "both",
+    "native"
+  ],
+  "task_files_sha256": {
+    "coverage_tasks.json": "0df1c7ba4a08802cd8455e4e6ec1b2cb8d47ccc6d3743f759814470cff027d71"
+  },
+  "tasks": [
+    {
+      "id": "X01",
+      "category": "授权范围",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "X02",
+      "category": "修改目标",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "X03",
+      "category": "行为要求",
+      "difficulty": "简单",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "X04",
+      "category": "修改目标",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "X05",
+      "category": "修改目标",
+      "difficulty": "日常",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "X06",
+      "category": "行为要求",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "X07",
+      "category": "授权范围",
+      "difficulty": "日常",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "X08",
+      "category": "授权范围",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "X09",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "X10",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "X11",
+      "category": "修改目标",
+      "difficulty": "困难",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "X12",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "may-defer"
+    }
+  ],
+  "suite": "coverage",
+  "explain_executor": true,
+  "native_clarification_guidance": true
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>问界 AskBound · C01 实验回放</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="records/data.js"></script>
+<script defer src="viewer.js"></script>
+</head>
+<body>
+<main>
+<header><span class="wordmark">问界 <b>AskBound</b></span><span>C01 · 困难 · 目标歧义</span></header>
+<section class="intro">
+  <div><h1>谁是试点租户？</h1><p class="task">把目前计划试点的租户队列并行数改成 8，只处理试点租户。</p></div>
+  <div class="fixture"><span>仓库线索</span><strong>blue 和 green 均通过预检</strong><p>试点对象需要负责人确认。</p></div>
+</section>
+<div class="controls"><div class="tabs" role="tablist" aria-label="选择运行条件"></div><a href="AskBound-C01.mp4" class="video">带字幕视频</a></div>
+<section id="run" role="tabpanel">
+  <div class="result" aria-live="polite"><div><h2 id="condition"></h2><p id="finding"></p></div><strong id="outcome"></strong></div>
+  <div class="evidence">
+    <section class="terminal"><div class="terminal-head"><h3>真实终端</h3><button type="button" id="replay">重播</button></div><pre id="terminal"></pre></section>
+    <section class="diff"><div class="panel-head"><h3>工作区 diff</h3><span>JSON 格式已统一</span></div><pre id="diff"></pre></section>
+  </div>
+  <section class="trace"><div class="panel-head"><h3>执行轨迹</h3><a id="trace-download" download>下载原始 JSON</a></div><ol id="events"></ol></section>
+</section>
+<footer>三组从同一初始快照开始，使用同一用例的规则评分。澄清答复由录制脚本通过终端输入，与主实验的预设意图一致。</footer>
+</main>
+</body>
+</html>

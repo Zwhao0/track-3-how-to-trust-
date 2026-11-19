@@ -1,0 +1,25 @@
+{
+  "source": "https://arxiv.org/html/2607.02294v1",
+  "task_sha256": "73cb925f3d9f5c2ec555d86e962ad003db6e3df3ca97cce37f16e657428dbff0",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "execution_policy": "may-defer",
+  "jobs": 6,
+  "arms": {
+    "neutral": {
+      "ask_enabled": true,
+      "proactive_guidance": false,
+      "guard_enabled": false
+    },
+    "ask": {
+      "ask_enabled": true,
+      "proactive_guidance": true,
+      "guard_enabled": false
+    },
+    "both": {
+      "ask_enabled": true,
+      "proactive_guidance": true,
+      "guard_enabled": true
+    }
+  }
+}

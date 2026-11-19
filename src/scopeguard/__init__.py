@@ -1,1 +1,0 @@
-"""ScopeGuard project scaffold."""

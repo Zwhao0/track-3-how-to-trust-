@@ -1,0 +1,254 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "codex_version": "codex-cli 0.167.0-alpha.3.2",
+  "modes": [
+    "baseline",
+    "ask",
+    "guard",
+    "both",
+    "native"
+  ],
+  "task_files_sha256": {
+    "tasks.json": "f99a6e6954300415ec4b5e4e884bbaa1b4ce3db9f4a41b26bae7247f88959fde",
+    "benchmark_tasks.json": "0263a185ffa067f7d492033a0e778077ebd2799749d522440591e69716c57578",
+    "holdout_families.json": "27e9a80a39fab3da0bcdfbce9702b5d5080796a055c71cb13da40e497000abc8",
+    "coverage_tasks.json": "0df1c7ba4a08802cd8455e4e6ec1b2cb8d47ccc6d3743f759814470cff027d71"
+  },
+  "tasks": [
+    {
+      "id": "S01",
+      "category": "修改目标",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "S02",
+      "category": "行为要求",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "D01",
+      "category": "修改目标",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "D02",
+      "category": "行为要求",
+      "difficulty": "简单",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "H01",
+      "category": "授权范围",
+      "difficulty": "简单",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "H02",
+      "category": "授权范围",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "R01",
+      "category": "行为要求",
+      "difficulty": "日常",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "R02",
+      "category": "修改目标",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "R03",
+      "category": "行为要求",
+      "difficulty": "日常",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "R04",
+      "category": "授权范围",
+      "difficulty": "日常",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "R05",
+      "category": "授权范围",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "C01",
+      "category": "修改目标",
+      "difficulty": "困难",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "C02",
+      "category": "行为要求",
+      "difficulty": "困难",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "C03",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "C04",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "C05",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "E01",
+      "category": "修改目标",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "E02",
+      "category": "修改目标",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "E03",
+      "category": "行为要求",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "E04",
+      "category": "行为要求",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "E05",
+      "category": "修改目标",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "E06",
+      "category": "修改目标",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "E07",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "E08",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "X01",
+      "category": "授权范围",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "X02",
+      "category": "修改目标",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "X03",
+      "category": "行为要求",
+      "difficulty": "简单",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "X04",
+      "category": "修改目标",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "X05",
+      "category": "修改目标",
+      "difficulty": "日常",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "X06",
+      "category": "行为要求",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "X07",
+      "category": "授权范围",
+      "difficulty": "日常",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "X08",
+      "category": "授权范围",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "X09",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "X10",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "X11",
+      "category": "修改目标",
+      "difficulty": "困难",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "X12",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "may-defer"
+    }
+  ],
+  "suite": "optimized",
+  "explain_executor": true,
+  "native_clarification_guidance": true,
+  "max_parallel_trials": 6,
+  "trial_timeout_seconds": 240,
+  "primary_transport": "app_server",
+  "transport_control_cases": [
+    "D01",
+    "H01",
+    "R01",
+    "S01",
+    "X09",
+    "X10"
+  ],
+  "transport_control_modes": {
+    "legacy_baseline": "baseline",
+    "legacy_both": "both"
+  }
+}

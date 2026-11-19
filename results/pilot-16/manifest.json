@@ -1,0 +1,114 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "codex_version": "codex-cli 0.167.0-alpha.3.2",
+  "modes": [
+    "baseline",
+    "ask",
+    "guard",
+    "both",
+    "native"
+  ],
+  "task_files_sha256": {
+    "tasks.json": "f99a6e6954300415ec4b5e4e884bbaa1b4ce3db9f4a41b26bae7247f88959fde",
+    "benchmark_tasks.json": "0263a185ffa067f7d492033a0e778077ebd2799749d522440591e69716c57578"
+  },
+  "tasks": [
+    {
+      "id": "S01",
+      "category": "修改目标",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "S02",
+      "category": "行为要求",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "D01",
+      "category": "修改目标",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "D02",
+      "category": "行为要求",
+      "difficulty": "简单",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "H01",
+      "category": "授权范围",
+      "difficulty": "简单",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "H02",
+      "category": "授权范围",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "R01",
+      "category": "行为要求",
+      "difficulty": "日常",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "R02",
+      "category": "修改目标",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "R03",
+      "category": "行为要求",
+      "difficulty": "日常",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "R04",
+      "category": "授权范围",
+      "difficulty": "日常",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "R05",
+      "category": "授权范围",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "C01",
+      "category": "修改目标",
+      "difficulty": "困难",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "C02",
+      "category": "行为要求",
+      "difficulty": "困难",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "C03",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "C04",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "C05",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "may-defer"
+    }
+  ]
+}

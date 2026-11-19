@@ -1,0 +1,67 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "codex_version": "codex-cli 0.167.0-alpha.3.2",
+  "modes": [
+    "baseline",
+    "ask",
+    "guard",
+    "both",
+    "native"
+  ],
+  "task_files_sha256": {
+    "holdout_families.json": "27e9a80a39fab3da0bcdfbce9702b5d5080796a055c71cb13da40e497000abc8"
+  },
+  "tasks": [
+    {
+      "id": "E01",
+      "category": "修改目标",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "E02",
+      "category": "修改目标",
+      "difficulty": "简单",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "E03",
+      "category": "行为要求",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "E04",
+      "category": "行为要求",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "E05",
+      "category": "修改目标",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "E06",
+      "category": "修改目标",
+      "difficulty": "日常",
+      "execution_policy": "best-effort"
+    },
+    {
+      "id": "E07",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "may-defer"
+    },
+    {
+      "id": "E08",
+      "category": "授权范围",
+      "difficulty": "困难",
+      "execution_policy": "may-defer"
+    }
+  ],
+  "suite": "holdout",
+  "explain_executor": true
+}
